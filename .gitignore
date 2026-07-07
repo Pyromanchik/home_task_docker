@@ -1,0 +1,38 @@
+# --- Общие временные и скрытые файлы ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# --- IDE и редакторы ---
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# --- Локальные настройки Docker (опционально, но рекомендуется) ---
+.dockerignore
+docker-compose.override.yml
+
+# --- Логи и временные файлы ---
+*.log
+tmp/
+temp/
+*.tmp
+
+# --- Кэш и дампы ---
+.cache/
+.docker/
+*.pid
+*.seed
+*.log.*
+
+# --- Секреты и чувствительные данные (важно!) ---
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+credentials.json
+secrets.yaml
